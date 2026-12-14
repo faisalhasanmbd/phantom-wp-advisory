@@ -27,6 +27,8 @@ Found on an Android 16 phone in December 2026. Findings are from static analysis
 
 Remote control through Accessibility, screen streaming and recording, hidden remote desktop, black screen overlay, PIN/password/pattern capture, notification and OTP reading, camera/microphone/file modules, resisting its own removal, and a mode aimed at Indian banking apps.
 
+**[Read the full analysis](ANALYSIS.md)**
+
 ## Indicators
 
 | Type | Value |
