@@ -1,27 +1,27 @@
 # Warning: "Phantom WP" Android spyware targeting banking users in India
 
-**Savdhaan:** yeh app aapka phone door se chala sakti hai, screen dekh sakti hai, PIN/password pakad sakti hai aur OTP padh sakti hai.
+**This app can control your phone remotely, watch your screen, capture your PIN and passwords, and read your OTPs.**
 
 Found on an Android 16 phone in December 2026. Findings are from static analysis; the malware was not run and its server was not contacted.
 
-## Kya aapke phone mein hai? (Check)
+## Is it on your phone?
 
-1. Settings mein **Accessibility** search karein. Koi anjaan app ON ho (jaise "Phantom WP" ya "Notification Reader"), to yeh khatre ka nishaan hai.
-2. Settings > Apps mein aisi app dekhein jiska icon home screen par nahi hai.
-3. Banking app "payments blocked" ya screen access ki warning de, to use andekha na karein.
+1. Open Settings and search for **Accessibility**. An unknown app switched on there (for example "Phantom WP" or "Notification Reader") is a danger sign.
+2. In Settings > Apps, look for an app that has no icon on your home screen.
+3. If a banking app says payments are blocked or warns about screen access, do not ignore it.
 
-## Mil jaye to
+## If you find it
 
-1. Turant internet band karein (Airplane mode).
-2. Kisi **doosre** saaf phone se bank/UPI block ya check karwayein aur password badlein.
-3. App uninstall karein, phir factory reset karein (purana app backup restore na karein).
-4. **1930** par call karein aur cybercrime.gov.in par complaint karein.
+1. Cut the internet at once (Airplane mode).
+2. From **another**, clean phone, have your bank/UPI checked or blocked and change your passwords.
+3. Uninstall the app, then factory reset (do not restore an old app backup).
+4. In India, call **1930** and file a complaint at cybercrime.gov.in.
 
-## Bachav
+## How to stay safe
 
-- WhatsApp, SMS ya website se aayi **APK kabhi install na karein**.
-- Jo app accessibility ke liye nahi bani, use Accessibility **kabhi na dein**.
-- Play Protect ON rakhein; Android 16 par ho to Advanced Protection ON karein.
+- **Never install an APK** received on WhatsApp, SMS or from a website.
+- **Never give Accessibility** to an app that is not an accessibility tool.
+- Keep Play Protect on. On Android 16, turn on Advanced Protection.
 
 ## What it can do (from the code)
 
